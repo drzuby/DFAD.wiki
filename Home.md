@@ -1,3 +1,6 @@
 Welcome to the DFAD wiki!
 
-// TODO
+# Temat
+System wykrywania anomalii u kierującego samochodem z wykorzystaniem urządzeń mobilnych
+
+# [[Wstępne założenia projektu|preface]]
