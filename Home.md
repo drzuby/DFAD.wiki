@@ -4,3 +4,4 @@ Welcome to the DFAD wiki!
 System wykrywania anomalii u kierującego samochodem z wykorzystaniem urządzeń mobilnych
 
 # [[Wstępne założenia projektu|preface]]
+# [[Przegląd literatury|sota]]
