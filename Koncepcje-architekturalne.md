@@ -23,4 +23,4 @@ Wykorzystanie sensorów w Android:
 ## Podgląd architektury
 
 
-![](https://imgur.com/oT1MyrT)
+![](https://i.imgur.com/oT1MyrT.png)
