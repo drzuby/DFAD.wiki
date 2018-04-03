@@ -1,6 +1,6 @@
 # Przegląd literatury
 Częścią zadania projektowego jest zrobienie przeglądu literatury pod względem istniejących już rozwiązań. 
-W celu wykonania tego zadania, przejrzane zostały publikacje naukowe traktujące o te tematycę, w tej sekcji zostaną wymienione oraz krótko opisane. 
+W celu wykonania tego zadania, przejrzane zostały publikacje naukowe traktujące o tej tematyce. W niniejszej sekcji zostaną one wymienione oraz krótko opisane. 
 Wykonany został również przegląd obecnie dostępnych źródeł danych o ruchu drogowym.
 
 # Publikacje
