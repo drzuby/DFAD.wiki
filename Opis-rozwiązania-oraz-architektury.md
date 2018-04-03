@@ -1,4 +1,4 @@
-# Koncepcje architekturalne
+# Opis rozwiązania oraz architektury
 
 ## Możliwości implementacyjne:
 
