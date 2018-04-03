@@ -6,6 +6,9 @@
     * https://blog.mindorks.com/android-tensorflow-machine-learning-example-ff0e9b2654cc
     * https://docs.aws.amazon.com/aws-mobile/latest/developerguide/how-to-android-machine-learning.html
     * https://software.intel.com/en-us/blogs/2013/10/28/implementing-face-detection-in-android - face detection
+    * http://onlinepresent.org/proceedings/vol92_2015/15.pdf - concentration detection
+    * można badać ile czasu oczy pozostają zamknięte (może jakiś filtr Kalmana wykorzystać do wykrywania oczu - jak zamknięte to filtr nie wykrywa ich ;p) 
+
 * Wykrywanie dźwięku: można wykrywać to czy ktoś rozmawia, skorelować np. trąbienie i jakąś nagłą akcję wykrytą za pomocą akcelerometru. 
 * Analizowanie przeciążeń i na tej podstawie określenie czy mamy do czynienia z sytuacją anomalną. Nagłe hamowanie lub przyśpieszanie, ostre wchodzenie w zakręt - można to wykryć. Zazwyczaj takie zachowanie kierowcy jest reakcją na pewne zdarzenie. Anomalne może być też to, że jedziemy i nie ma żadnych drgań - jazda jest monotonna i kierowca może zasnąć? 
 Wykorzystanie sensorów w Android:
