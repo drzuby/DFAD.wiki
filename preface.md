@@ -1,7 +1,7 @@
 # Motywacja
 
-Pomimo dużego postępu technologicznego na polskich drogach nadal co roku giną tysiące osób<sup>[[1]](#ref1)</sup>. Istnieje zatem potrzeba zwiększenia bezpieczeństwa kierujących pojazdami oraz ich pasażerów czy przechodniów. Istnieją już systemy badania stanu kierowcy oraz pojazdu, jednakżę są one zintegrowane z pojazdem oraz ich montaż wiąże się z dodatkowymi kosztami. Normą w dzisiejszych czasach jest posiadanie urządzenia mobilnego (np. smartfony).
-Czujniki zamontowane w tych urządzeniach mogą służyć do profilowania sposobu zmiany ich położenia, daję to możliwość rozpoznawania negatywnych wzorców poruszania się związanych np. nieprawidłową jazdą samochodem. Jest za tem nisza rynkowa, która stanowi motywację tego projektu.
+Pomimo dużego postępu technologicznego na polskich drogach nadal co roku giną tysiące osób<sup>[[1]](#ref1)</sup>. Istnieje zatem potrzeba zwiększenia bezpieczeństwa kierujących pojazdami oraz ich pasażerów czy przechodniów. Istnieją już systemy badania stanu kierowcy oraz pojazdu, jednakże są one zintegrowane z pojazdem oraz ich montaż wiąże się z dodatkowymi kosztami. Normą w dzisiejszych czasach jest posiadanie urządzenia mobilnego (np. smartfony).
+Czujniki zamontowane w tych urządzeniach mogą służyć do profilowania sposobu zmiany ich położenia. Daje to możliwość rozpoznawania negatywnych wzorców poruszania się związanych z nieprawidłowy sposobem kierowania samochodem. Jest zatem nisza rynkowa, która stanowi motywację tego projektu.
 
 
 # Cel projektu
