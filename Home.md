@@ -5,3 +5,4 @@ System wykrywania anomalii u kierującego samochodem z wykorzystaniem urządzeń
 
 # [[Wstępne założenia projektu|preface]]
 # [[Przegląd literatury|sota]]
+# [[Opis Rozwiązania oraz Architektury|sol_and_arch]]
