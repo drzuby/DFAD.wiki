@@ -17,9 +17,9 @@ Wykorzystanie sensorów w Android:
     * https://code.tutsplus.com/tutorials/using-the-accelerometer-on-android--mobile-22125
 * Analizowanie ruchu np. GSM. Czy kierowca w czasie jazdy korzysta z telefonu.
     * TODO: znaleźć API 
-* Informacje o ruchu i trasie (GPS) - dość istotne bo pozwala stwierdzić czy w ogóle się poruszamy (chociaż w sumie z akceleromentru też to wiemy w pewnym ograniczonym stopniu - nie daje nam np. naszej prędkości poruszania się) 
+* Informacje o ruchu i trasie (GPS) - istotne w celu stwierdzenia ruchu pojazdu (informacja z akcelerometru jest niewystarczająca - brak prędkości) 
     * https://developer.android.com/guide/topics/location/strategies.html
-    * https://developer.here.com/documentation/map-feedback/topics/resource-type-road-properties.html - informacja jakiej kategorii droga to jest, i wtedy wiemy czy nasza prędkość z GPS jest odpowiednia. Jak jedziemy 120 na 50 to jest coś być może nie w porządku. 
+    * https://developer.here.com/documentation/map-feedback/topics/resource-type-road-properties.html - informacja o kategorii drogi którą pojazd się porusza. Pozwala to stwierdzić czy prędkość pojazdu skorelowana z prędkością odczytaną z GPS jest odpowiednia dla tego kategorii. Znaczące przekroczenie prędkości może oznaczać sytuację nietypową. 
 
 ## Podgląd architektury
 ![](https://i.imgur.com/oT1MyrT.png)
