@@ -27,7 +27,6 @@ Wykorzystanie sensorów w Android:
 ## Etapy prac nad rozwiązaniem
 
 Poniższe listowanie ma charakter ciągły - jest modyfikowane w zależności od aktualnych warunków i stanu prac. 
-Ostatnia aktualizacja schematu: 03.04.2018; 18:25
 
 * I faza - wstęp: 
     * zapoznanie się z tematyką (sota, dostepne rozwiązania programowe),
@@ -38,3 +37,5 @@ Ostatnia aktualizacja schematu: 03.04.2018; 18:25
     * faza w której powstaje prototyp rozwiązania, 
     * zapoznanie się z możliwościami sprzętowymi dla dalszych prac nad projektem
     * **wytworzenie**: aplikacji dla Android, która wykrywa stan oczu (zamknięte/otwarte)
+
+_Ostatnia aktualizacja schematu: 03.04.2018; 18:25_
