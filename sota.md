@@ -35,9 +35,22 @@ Wykonany został również przegląd obecnie dostępnych źródeł danych o ruch
         - https://www.microsoft.com/en-us/research/project/nericell/ - windows phone, np. używa mikrofonu do wykrywania trąbienia
         - http://vehicularlab.uni.lu/projects/sensefleet/
 - Driving Style Recognition Using a Smartphone as a Sensor Platform<sup>[[4]](#ref4)</sup>
+    - Autorzy proponują system klasyfikujący styl jazdy kierowcy jako agresywny lub typowy (nieagresywny).
+    - Już sama wiedza kierowcy o monitorowaniu jego jazdy przez urządzenie wpływa pozytywnie na bezpieczeństwo jazdy.
+    - Proponowane rozwiązanie działa w całym zakresie na urządzeniu mobilnym. Nie są używane zewnętrzne dane oraz zasoby obliczeniowe.
+    - Dzwiękowe powiadomienie o agresywnej jeździe. Udostępnione są dane z czujników na podstawie których ogłoszono alarm oraz te z okresu przed takim wykryciem.
+    - Na podstawie danych z żyroskopu, akcelerometru oraz kątów Eulera orientacji urządzenia wykrywane są fragmenty sygnału które odpowiadają za wykonanie manewru. Następnie te fragmenty są porównywane z wcześniej przygotowanymi wzorcami w celu ich klasyfikacji jako agresywne lub nie.
 - WreckWatch: Automatic Traffic Accident Detection and Notification with Smartphones<sup>[[5]](#ref5)</sup>
+    - Proponowany jest system wykrywający wypadki drogowe oraz automatycznie powiadamiający odpowiednie służby.
+    - Zapobieganie fałszywym alarmom jest kluczowym wyzwaniem w tego typu systemach.
+    - System może przekazywać również podstawowe informacje na temat sceny zdarzenia do służb (ratownikom), np. dane z kamery urządzenia oraz mikrofonu.
 - Safe Driving Using Mobile Phones<sup>[[6]](#ref6)</sup>
+    - Analiza skuteczności wykorzystania urządzeń mobilnych do asystowania kierowcy w celu zwiększenia bezpieczeństwa.
+    - Rozważana jest czułość przyrządów pomiarowych czy wpływ położenia urządzenia w pojeździe na rozpoznawanie manewrów.
+    - Autorzy sugerują mierzenie stanu pojazdu (np. wykrywanie wczesnych zmian biegów a automatycznych skrzyniach biegów), analizę wzorców zachowania kierowcy oraz analizę stanu drogi (stan nawierzchni np. dziury).
 - Survey of smartphone-based sensing in vehicles for intelligent transportation system applications<sup>[[7]](#ref7)</sup>
+    - Przegląd literatury traktującej o zastosowaniu urządzeń mobilnych w inteligentnych systemach transportowych (ITS).
+    
     
 
     
