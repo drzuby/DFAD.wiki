@@ -1,4 +1,4 @@
-# Opis rozwiązania oraz architektury
+# Opis Rozwiązania oraz Architektury
 
 ## Możliwości implementacyjne:
 
