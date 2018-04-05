@@ -4,7 +4,7 @@
 
 * Wykrywanie obrazu: wykrywanie twarzy, oczu, ust, kierunku patrzenia. Możliwość wykrywania koncentracji kierowcy (TODO: zbadać możliwości ML dla Android):
     * https://blog.mindorks.com/android-tensorflow-machine-learning-example-ff0e9b2654cc
-    * https://docs.aws.amazon.com/aws-mobile/latest/developerguide/how-to-android-machine-learning.html
+    * https://docs.aws.amazon.com/aws-mobile/latest/developerguide/how-to-android-machine-learning.html - obliczenia dla ML są kosztowne; wykorzystanie architektury _thick-client_; obliczenia w chmurze
     * https://software.intel.com/en-us/blogs/2013/10/28/implementing-face-detection-in-android - face detection
     * http://onlinepresent.org/proceedings/vol92_2015/15.pdf - concentration detection
     * można badać ile czasu oczy pozostają zamknięte (wykorzystanie openCV lub mobileVision; filtr Kalmana)
