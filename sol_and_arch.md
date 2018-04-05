@@ -2,7 +2,7 @@
 
 ## Możliwości implementacyjne:
 
-* Wykrywanie obrazu: można wykrywać twarz, oczy, usta, na co się ktoś patrzy. Na tej podstawie wykrywać koncentrację kierowcy (TODO: zbadać możliwości ML dla Android):
+* Wykrywanie obrazu: wykrywanie twarzy, oczu, ust, kierunku patrzenia. Możliwość wykrywania koncentracji kierowcy (TODO: zbadać możliwości ML dla Android):
     * https://blog.mindorks.com/android-tensorflow-machine-learning-example-ff0e9b2654cc
     * https://docs.aws.amazon.com/aws-mobile/latest/developerguide/how-to-android-machine-learning.html
     * https://software.intel.com/en-us/blogs/2013/10/28/implementing-face-detection-in-android - face detection
@@ -10,12 +10,12 @@
     * można badać ile czasu oczy pozostają zamknięte (wykorzystanie openCV lub mobileVision; filtr Kalmana)
     * https://developers.google.com/vision/
 
-* Wykrywanie dźwięku: można wykrywać to czy ktoś rozmawia, skorelować np. trąbienie i jakąś nagłą akcję wykrytą za pomocą akcelerometru. 
-* Analizowanie przeciążeń i na tej podstawie określenie czy mamy do czynienia z sytuacją anomalną. Nagłe hamowanie lub przyśpieszanie, ostre wchodzenie w zakręt - można to wykryć. Zazwyczaj takie zachowanie kierowcy jest reakcją na pewne zdarzenie. Anomalne może być też to, że jedziemy i nie ma żadnych drgań - jazda jest monotonna i kierowca może zasnąć? 
+* Wykrywanie dźwięku: wykrywanie rozmów, dźwięków. Skorelowanie np. trąbienia i pewnej akcji pojazdu za pomocą akcelerometru (np. nagły skręt). 
+* Analizowanie przeciążeń,  określenie czy mamy do czynienia z sytuacją anomalną. Nagłe hamowanie lub przyśpieszanie, ostre wchodzenie w zakręt - istnieją możliwości rozpoznania tego. Zazwyczaj takie zachowanie kierowcy jest reakcją na pewne zdarzenie. Ponadto anomalne może być jazda i brak lub minimalne drgania - jazda jest monotonna i kierowca może zasnąć.
 Wykorzystanie sensorów w Android:
     * https://developer.android.com/guide/topics/sensors/sensors_overview.html
     * https://code.tutsplus.com/tutorials/using-the-accelerometer-on-android--mobile-22125
-* Analizowanie ruchu np. GSM. Czy kierowca w czasie jazdy korzysta z telefonu.
+* Analizowanie ruchu np. GSM. Stwierdzenie czy kierowca w czasie jazdy korzysta z telefonu.
     * TODO: znaleźć API 
 * Informacje o ruchu i trasie (GPS) - istotne w celu stwierdzenia ruchu pojazdu (informacja z akcelerometru jest niewystarczająca - brak prędkości) 
     * https://developer.android.com/guide/topics/location/strategies.html
