@@ -22,7 +22,26 @@ Wykorzystanie sensorów w Android:
     * https://developer.here.com/documentation/map-feedback/topics/resource-type-road-properties.html - informacja o kategorii drogi którą pojazd się porusza. Pozwala to stwierdzić czy prędkość pojazdu skorelowana z prędkością odczytaną z GPS jest odpowiednia dla tego kategorii. Znaczące przekroczenie prędkości może oznaczać sytuację nietypową. 
 
 ## Podgląd architektury
+
+### Warstwy systemu
 ![](https://i.imgur.com/oT1MyrT.png)
+
+### Opis
+
+W środowisku przewidziano miejsce na użytkownika oraz system. Użytkownik jest jednocześnie źródłem danych dla systemu oraz odbiorcą przetworzonych informacji. System składa się z trzech warstw: 
+* zasobów - obejmuje zbiór sensorów, modeli danych oraz pamięci dyskowej udostępniony przez system operacyjny aplikacji do monitorowania anomalii. W skład tego zbioru, oprócz przestrzeni dyskowej, wchodzą m.in. żyroskop, akcelerometr, dane z GPS, ruch GSM, kamera frontowa.
+* przetwarzającej - zajmuje się 
+* rezultatów - 
+
+
+## Stos technologiczny
+
+Projekt tworzony jest w IDE Android Studio 3. Implementacja oparta jest o język programowania Java w wersji 8, dodatkowo do budowy aplikacji wykorzystano następujący zbiór narzędzi, technologii i bibliotek:
+
+* Android Camera API;
+* Android Sensors;
+* Gradle;
+* Git; 
 
 ## Etapy prac nad rozwiązaniem
 
@@ -38,4 +57,4 @@ Poniższe listowanie ma charakter ciągły - jest modyfikowane w zależności od
     * zapoznanie się z możliwościami sprzętowymi dla dalszych prac nad projektem
     * **wytworzenie**: aplikacji dla Android, która wykrywa stan oczu (zamknięte/otwarte)
 
-_Ostatnia aktualizacja schematu: 03.04.2018; 18:25_
+_Ostatnia aktualizacja schematu: 08.05.2018; 14:25_
