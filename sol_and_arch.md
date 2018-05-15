@@ -30,8 +30,8 @@ Wykorzystanie sensorów w Android:
 
 W środowisku przewidziano miejsce na użytkownika oraz system. Użytkownik jest jednocześnie źródłem danych dla systemu oraz odbiorcą przetworzonych informacji. System składa się z trzech warstw: 
 * zasobów - obejmuje zbiór sensorów, modeli danych oraz pamięci dyskowej udostępniony przez system operacyjny aplikacji do monitorowania anomalii. W skład tego zbioru, oprócz przestrzeni dyskowej, wchodzą m.in. żyroskop, akcelerometr, dane z GPS, ruch GSM, kamera frontowa.
-* przetwarzającej - zajmuje się 
-* rezultatów - 
+* przetwarzającej - zakres funkcjonalności tej warstwy obejmuje wykorzystanie danych zbieranych w warstwie zasobów, w celu wykonania określonych obliczeń. Dane dostarczane jako _input_ mają charakter _real-time_, co stanowi znaczące wyzwanie. W związku z tym nie wyklucza się oddelegowanie części zadań tej warstwy (które nie muszą być przetworzone natychmiast) zewnętrznemu serwerowi zdolnego wykonywać złożone operacje. Mogłoby to być uzasadnione gdyby wykorzystanie energii na obliczenia przewyższało wykorzystanie jej na komunikację. Obliczenia wykonywane na danych przetwarzane byłyby częściowo równolegle przez moduły odpowiedzialne za sztuczną inteligencję (np. uczenie maszynowe; detekcja oczu), wykrywanie anomalii (np. nietypowe odczyty z akcelerometru) czy moduły matematyczne (parsowanie wchodzących danych). 
+* rezultatów - odpowiada za udostępnienie warunków środowiskowych (np. ustawień aplikacji) oraz wytworzonych rezultatów, w określonej formie, klientowi. Takie wyniki mogą być zarówno eksportowane do sieci (w celu późniejszej analizy przez klienta bądź administratora), na ekran smartphone'a do wglądu graficznego, jak również w postaci określonych sygnałów ostrzegawczych (w czasie rzeczywistym) w celu ostrzeżenia klienta o wykrytej sytuacji nietypowej. 
 
 
 ## Stos technologiczny
@@ -57,4 +57,4 @@ Poniższe listowanie ma charakter ciągły - jest modyfikowane w zależności od
     * zapoznanie się z możliwościami sprzętowymi dla dalszych prac nad projektem
     * **wytworzenie**: aplikacji dla Android, która wykrywa stan oczu (zamknięte/otwarte)
 
-_Ostatnia aktualizacja schematu: 08.05.2018; 14:25_
+_Ostatnia aktualizacja schematu: 15.05.2018; 13:46_
